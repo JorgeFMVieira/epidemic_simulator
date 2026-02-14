@@ -1,0 +1,57 @@
+.users-container {
+  width: 800px;
+  margin: 30px auto;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.users-table th,
+.users-table td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+.users-edit {
+  margin-right: 10px;
+  color: #1976d2;
+  text-decoration: none;
+}
+
+.users-delete {
+  color: red;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.users-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.users-form label {
+  margin-top: 10px;
+}
+
+.users-form input {
+  padding: 5px;
+  margin-top: 5px;
+}
+
+.users-form button {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.users-form button:hover {
+  background-color: #1565c0;
+}

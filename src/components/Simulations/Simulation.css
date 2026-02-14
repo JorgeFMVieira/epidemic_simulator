@@ -1,0 +1,141 @@
+.sim-container {
+  width: 800px;
+  margin: 30px auto;
+}
+
+.sim-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.sim-table th,
+.sim-table td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+.sim-create-btn {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  background-color: #1976d2;
+  color: white;
+  text-decoration: none;
+  border-radius: 3px;
+}
+
+.sim-create-btn:hover {
+  background-color: #1565c0;
+}
+
+.sim-detail {
+  color: #1976d2;
+  text-decoration: none;
+}
+
+.sim-detail:hover {
+  text-decoration: underline;
+}
+
+.sim-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.sim-form label {
+  margin-top: 10px;
+}
+
+.sim-form input {
+  padding: 5px;
+  margin-top: 5px;
+}
+
+.sim-form button {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.sim-form button:hover {
+  background-color: #1565c0;
+}
+
+
+.sim-page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+  font-family: Arial, sans-serif;
+}
+
+.page-title {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.sim-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.sim-form,
+.current-sim {
+  flex: 1 1 400px;
+  background: #f9f9f9;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.sim-form input {
+  width: 100%;
+  margin-bottom: 0.5rem;
+  padding: 0.3rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.sim-form button {
+  margin-top: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  background-color: #4caf50;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.sim-form button:hover {
+  background-color: #45a049;
+}
+
+.history-section {
+  margin-top: 3rem;
+}
+
+.history-item {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.history-params span {
+  display: inline-block;
+  margin-right: 1rem;
+}
+
+@media (max-width: 768px) {
+  .sim-grid {
+    flex-direction: column;
+  }
+}
